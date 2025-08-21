@@ -1,0 +1,1 @@
+export type QtEvents = "button_click" | "etc";
